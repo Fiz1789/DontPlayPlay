@@ -43,5 +43,3 @@ Thank you for playing! Please feel free to leave any comments or feedback for th
 > *'Don't Play Play!' is a typing game targeted towards Primary and Secondary School kids (ages 8–16). Basic interactions are done via text input. Mix and match keywords to figure out how to escape!*
 
 --- 
-
-This format will render beautifully on GitHub, supports dark/light mode, and is fully mobile-responsive. Let me know if you'd like a version with emojis removed or tailored for itch.io instead!
