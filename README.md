@@ -1,5 +1,3 @@
-Absolutely! Here's your content converted into a clean, **GitHub README-friendly Markdown format** — removing HTML/CSS, using proper Markdown syntax, and preserving all your links, images, and tone:
-
 ---
 
 # 🔥 Don't Play Play!
